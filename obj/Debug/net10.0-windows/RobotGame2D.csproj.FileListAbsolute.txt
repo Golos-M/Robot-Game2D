@@ -1,0 +1,14 @@
+C:\Users\matve\Documents\RobotGame2D\obj\Debug\net10.0-windows\RobotGame2D.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\matve\Documents\RobotGame2D\obj\Debug\net10.0-windows\RobotGame2D.AssemblyInfoInputs.cache
+C:\Users\matve\Documents\RobotGame2D\obj\Debug\net10.0-windows\RobotGame2D.AssemblyInfo.cs
+C:\Users\matve\Documents\RobotGame2D\obj\Debug\net10.0-windows\RobotGame2D.csproj.CoreCompileInputs.cache
+C:\Users\matve\Documents\RobotGame2D\bin\Debug\net10.0-windows\RobotGame2D.exe
+C:\Users\matve\Documents\RobotGame2D\bin\Debug\net10.0-windows\RobotGame2D.deps.json
+C:\Users\matve\Documents\RobotGame2D\bin\Debug\net10.0-windows\RobotGame2D.runtimeconfig.json
+C:\Users\matve\Documents\RobotGame2D\bin\Debug\net10.0-windows\RobotGame2D.dll
+C:\Users\matve\Documents\RobotGame2D\bin\Debug\net10.0-windows\RobotGame2D.pdb
+C:\Users\matve\Documents\RobotGame2D\obj\Debug\net10.0-windows\RobotGame2D.dll
+C:\Users\matve\Documents\RobotGame2D\obj\Debug\net10.0-windows\refint\RobotGame2D.dll
+C:\Users\matve\Documents\RobotGame2D\obj\Debug\net10.0-windows\RobotGame2D.pdb
+C:\Users\matve\Documents\RobotGame2D\obj\Debug\net10.0-windows\RobotGame2D.genruntimeconfig.cache
+C:\Users\matve\Documents\RobotGame2D\obj\Debug\net10.0-windows\ref\RobotGame2D.dll
